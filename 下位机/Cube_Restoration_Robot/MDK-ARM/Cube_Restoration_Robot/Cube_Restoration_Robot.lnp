@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"cube_restoration_robot\startup_stm32f103xe.o"
+"cube_restoration_robot\motor.o"
+"cube_restoration_robot\main.o"
+"cube_restoration_robot\gpio.o"
+"cube_restoration_robot\usart.o"
+"cube_restoration_robot\stm32f1xx_it.o"
+"cube_restoration_robot\stm32f1xx_hal_msp.o"
+"cube_restoration_robot\stm32f1xx_hal_gpio_ex.o"
+"cube_restoration_robot\stm32f1xx_hal_tim.o"
+"cube_restoration_robot\stm32f1xx_hal_tim_ex.o"
+"cube_restoration_robot\stm32f1xx_hal_uart.o"
+"cube_restoration_robot\stm32f1xx_hal.o"
+"cube_restoration_robot\stm32f1xx_hal_rcc.o"
+"cube_restoration_robot\stm32f1xx_hal_rcc_ex.o"
+"cube_restoration_robot\stm32f1xx_hal_gpio.o"
+"cube_restoration_robot\stm32f1xx_hal_dma.o"
+"cube_restoration_robot\stm32f1xx_hal_cortex.o"
+"cube_restoration_robot\stm32f1xx_hal_pwr.o"
+"cube_restoration_robot\stm32f1xx_hal_flash.o"
+"cube_restoration_robot\stm32f1xx_hal_flash_ex.o"
+"cube_restoration_robot\stm32f1xx_hal_exti.o"
+"cube_restoration_robot\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "Cube_Restoration_Robot\Cube_Restoration_Robot.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Cube_Restoration_Robot.map" -o Cube_Restoration_Robot\Cube_Restoration_Robot.axf

@@ -1,0 +1,9 @@
+org.qtproject.example-java-0 /home/mzh/Qt/6.4.2/android_arm64_v8a/src/android/java/res
+org.qtproject.example-pngs-1 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/build/generated/res/pngs/debug
+org.qtproject.example-resValues-2 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/build/generated/res/resValues/debug
+org.qtproject.example-rs-3 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/build/generated/res/rs/debug
+org.qtproject.example-mergeDebugResources-4 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+org.qtproject.example-mergeDebugResources-5 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+org.qtproject.example-merged_res-6 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/build/intermediates/merged_res/debug
+org.qtproject.example-android-build-7 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/res
+org.qtproject.example-debug-8 /home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/src/debug/res

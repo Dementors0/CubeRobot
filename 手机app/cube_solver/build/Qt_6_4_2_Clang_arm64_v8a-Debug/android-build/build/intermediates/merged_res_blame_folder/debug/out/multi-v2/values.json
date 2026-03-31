@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "org.qtproject.example-mergeDebugResources-4:/values/values.xml",
+            "map": [
+                {
+                    "source": "/home/mzh/Qt/6.4.2/android_arm64_v8a/src/android/java/res/values/strings.xml",
+                    "from": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "85,193",
+                        "endColumns": "107,97",
+                        "endOffsets": "188,286"
+                    },
+                    "to": {
+                        "startLines": "21,24",
+                        "startColumns": "4,4",
+                        "startOffsets": "979,1286",
+                        "endColumns": "107,97",
+                        "endOffsets": "1082,1379"
+                    }
+                },
+                {
+                    "source": "/home/mzh/qt_project/cube_solver/build/Qt_6_4_2_Clang_arm64_v8a-Debug/android-build/res/values/libs.xml",
+                    "from": {
+                        "startLines": "4,21,9,27,25,28,26",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "148,783,275,1231,1024,1282,1183",
+                        "endLines": "7,23,19,27,25,28,26",
+                        "endColumns": "12,12,12,50,158,47,47",
+                        "endOffsets": "269,1018,777,1277,1178,1325,1226"
+                    },
+                    "to": {
+                        "startLines": "2,6,9,20,22,23,25",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,181,421,928,1087,1246,1384",
+                        "endLines": "5,8,19,20,22,23,25",
+                        "endColumns": "12,12,12,50,158,39,47",
+                        "endOffsets": "176,416,923,974,1241,1281,1427"
+                    }
+                }
+            ]
+        }
+    ]
+}
